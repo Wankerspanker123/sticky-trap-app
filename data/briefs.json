@@ -1,7 +1,42 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-11-23",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-11-23",
+      "label": "Morning Brief",
+      "title": "Texas Governor-Elect Pushes Cannabis Ballot Measure as Companies Sue DEA Over Rescheduling Deadlines Nationally; Michigan Dispensaries Roll Out Green Wednesday Deals",
+      "top": "Nationally, three medical marijuana companies sued the DEA in federal court this week over an Oct. 30 directive setting a Nov. 29 deadline for 'Timely Applicant' federal registrations, arguing the agency's move exceeds its authority and contradicts the rescheduling order Attorney General Todd Blanche signed in April. Texas Governor-elect Gina Hinojosa, who unseated Gov. Greg Abbott in this month's election, said she wants to let voters decide 'the future of THC' through a ballot measure, as Rep. Marc Veasey argued the GOP's hemp-THC crackdown cost Republicans votes in Texas's midterms. Elsewhere, Indiana Secretary of State-elect Beau Bayh said Indiana voters should be able to put marijuana legalization on the ballot, and Philadelphia's City Council passed a resolution urging Pennsylvania's newly Democratic-controlled Senate to legalize adult-use cannabis. In Michigan, dispensaries including Bowdega, Green Pharm, Pleasantrees and Noxx Cannabis are rolling out Green Wednesday and Black Friday discounts of up to 50-70% ahead of the Thanksgiving weekend.",
+      "local": [
+        {
+          "text": "Michigan dispensaries are rolling out some of their biggest discounts of the year for Green Wednesday and Black Friday: Bowdega is offering up to 50% off across many brands, Green Pharm has 40-50% off roughly three dozen brands plus $200 gift bags for its first 100 Black Friday customers, Pleasantrees is running 50% off concentrates and infused flower, and Noxx Cannabis in Pleasant Ridge is mixing percentage discounts with a buy-one-get-one offer.",
+          "source": "Detroit Metro Times",
+          "url": "https://www.metrotimes.com/weed-2/big-cannabis-discounts-hit-michigan-for-green-wednesday-and-black-friday/"
+        }
+      ],
+      "national": [
+        {
+          "text": "Three marijuana companies sued the DEA in federal court over an Oct. 30 'Timely Applicant' directive that set a Nov. 29 deadline for medical cannabis businesses to secure federal registration under the agency's rescheduling-related protections; the companies argue the directive contravenes the rescheduling order Attorney General Todd Blanche signed in April and amounts to a legislative rule improperly issued without notice and comment.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/medical-marijuana-companies-sue-dea-in-federal-court-over-restrictions-it-imposed-for-rescheduling-protections/"
+        },
+        {
+          "text": "Indiana Secretary of State-elect Beau Bayh (D) said Indiana voters should be able to decide on legalizing marijuana, calling for a constitutional amendment to let residents collect signatures for citizen ballot initiatives, something state law currently does not allow.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/indiana-voters-should-be-able-to-decide-on-legalizing-marijuana-new-secretary-of-state-says/"
+        },
+        {
+          "text": "Philadelphia's City Council passed a resolution urging the Pennsylvania legislature to legalize adult-use marijuana now that Democrats have won control of the state Senate, pointing to a prior city decriminalization ordinance and a voter-approved referendum calling for statewide legalization.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/pennsylvania-should-legalize-marijuana-under-new-democratic-control-philadelphia-city-council-resolution-says/"
+        },
+        {
+          "text": "Texas Governor-elect Gina Hinojosa, who defeated Gov. Greg Abbott this month, said she wants to give Texans a vote on 'the future of THC,' while Rep. Marc Veasey (D-TX) said voters 'pissed off' about Republicans' hemp-THC crackdown punished the GOP at the ballot box in the midterms.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/texas-governor-wants-to-put-cannabis-on-the-ballot-newsletter-november-23-2026"
+        }
+      ]
+    },
     {
       "date": "2026-11-19",
       "label": "Morning Brief",
