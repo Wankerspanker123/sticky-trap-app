@@ -1,7 +1,26 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-24",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-11-24",
+      "label": "Morning Brief",
+      "title": "DEA Fights Marijuana Businesses' Rescheduling Lawsuits Ahead of Nov. 29 Deadline as FDA Stays Silent on Compass's Psilocybin Application",
+      "top": "Nationally, the DEA pushed back in federal court against marijuana businesses' legal challenges to the registration rules it imposed under the rescheduling order, defending its 'Timely Applicant' policy and Nov. 29 deadline for medical cannabis companies to confirm their trading partners' federal registration status; the two consolidated lawsuits include plaintiffs G.P.M. II, LLC, MLH Explorations LLC, Tri-Mountain Pure, LLC and Story of PA CR, LLC, and the agency says it received roughly 7,100 registration applications during the initial 60-day window. Separately, more than two weeks after Compass Pathways filed a New Drug Application for its synthetic-psilocybin therapy COMP360 in treatment-resistant depression under a priority-review voucher, the FDA still had not publicly confirmed it accepted the filing for review, with the company still eyeing a possible first-half-2027 launch if cleared. No Michigan-specific cannabis story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "The DEA filed a brief opposing two consolidated federal lawsuits from marijuana businesses challenging the registration rules it imposed under the rescheduling order, defending its Nov. 29 deadline for 'Timely Applicant' supply-chain verification; plaintiffs include G.P.M. II, LLC, MLH Explorations LLC, Tri-Mountain Pure, LLC and Story of PA CR, LLC, and the agency says it received about 7,100 registration applications in the initial 60-day window.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/dea-pushes-back-on-cannabis-biz-lawsuits-over-rescheduling-rules-newsletter-november-24-2026"
+        },
+        {
+          "text": "More than two weeks after Compass Pathways filed its New Drug Application for synthetic psilocybin therapy COMP360 in treatment-resistant depression under an FDA priority-review voucher, the agency still had not publicly confirmed it accepted the filing for review; the company is still targeting a possible first-half-2027 launch if the therapy is approved.",
+          "source": "Technology.org",
+          "url": "https://www.technology.org/2026/11/24/psilocybin-fda-decision-compass-comp360-2027/"
+        }
+      ]
+    },
     {
       "date": "2026-11-23",
       "label": "Morning Brief",
