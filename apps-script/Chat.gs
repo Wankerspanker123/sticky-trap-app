@@ -45,7 +45,7 @@
  */
 
 var PROP = PropertiesService.getScriptProperties();
-var CODE_VERSION = 76;   // v76 11/18 'survey' POST action: post-order survey page -> tab 'Client Survey' + low scores to Monday (@Tanda @Erin).   // v75 9/24 Shane 'when the status is switched it auto changes the date so it stays live and current': `order_stage` now accepts `due` and writes it alongside the move, logging the change in history. The tracker was showing whatever due date the order was CREATED with, so it drifted from the spec. `order_update` always accepted `due`; nothing ever sent it. We only write the date the caller supplies - never invent or shift one.   // v74 9/24 Shane on who answers a hand-off: the promise is no longer 'Erin will text you back' - it is 'a team member will get back to you within one business day, by phone or email, whichever you prefer', and on a Saturday or Sunday it adds that we are closed weekends so it will be Monday. The bot now asks how they would rather be reached instead of assuming a text.   // v73 9/23 Shane 'build it': `chats` action (PIN only) reads the chat log, ratings and hand-offs back out - written since v1, never read, so nobody has ever seen what customers actually ask. Device ids are hashed to 6 chars in the payload; answers trimmed to 400. Feeds Downloads\\chat_review.py.   // v72 9/23 Shane 'mirror need art too': second park stage `need_art` ('We need your art') - same shape as v71's waiting: not in STAGE_ORDER, exempt from only_forward, and a client-mail milestone. Wording matches the art_nudge mail so a client hears one message, not two.   // v71 9/23 Shane 'add the waiting on client stage to the tracker': new stage `waiting` ('Waiting on you') - a PARK, not a rung: not in STAGE_ORDER so it never shows as a step on the client's ladder, exempt from only_forward so the team can park a job from wherever it is, and a client-mail milestone because it exists precisely when we need something from them (client mail is still OFF, so nothing sends).   // v70 9/22 Shane 'turn off emails to clients until i figure updates and tracking out': CLIENT_MAIL_OFF - no stage email, no push, no console Resend, no phone-lookup link email. Staff/owner alerts and the signed NDA copy are untouched. Back on with Script Property CLIENT_MAIL=on, no redeploy.   // v69 9/22 CLIENT NOTICE POLICY (Shane, via the Monday & Square handoff - Budding Bliss got 5 automated emails in an hour): a client is emailed ONLY when we need something from them - invoice sent (pay), proof sent (approve), ready/shipped (collect). Everything else is page-only. Max ONE client email per order per day. order_stage takes silent:true, notify accepts 'none', and an order built from an invoice does not get a new-order email.   // v68 9/22 Shane 'delete the reauth flow': the re-authorization path is gone - action, handler, the 6-day hold-expiry emailer, the tracker button and the cart screen. It only existed to rescue the 7-day hold that v67 removed. A failed charge is now just a declined card at checkout.   // v67 9/22 Shane ('if a card is run it is authorized and charged - its not contingent on a proof being done. what if that proof required design work?'): app card orders are CAPTURED at order time (autocomplete:true). No 7-day hold, no expiry, no re-auth chase. Refunds are manual in Square: what they paid less design/pre-press/proofing already done, and nothing once it is on the press.   // v66 9/22 Shane ('monday is just on hold while we restructure it'): MONDAY_HOLD - the bot stops writing to Monday. Chat leads still land in the leads sheet and the ATTN ERIN email; no card, no update. Flip MONDAY_HOLD to false (or set Script Property MONDAY_HOLD=off) when the restructure is done.   // v65 9/21 Shane: 'for the time being do not send anything to erinnomids - send it to thestickytrap gmail to her attention': chat leads -> owner inbox + thestickytrap@ with ATTN ERIN in the subject.   // v64 9/21 Shane 'leads to Erin too': chat leads (hand-off + lead_phone) go to the owner AND Erin; every other alert stays owner-only.   // v63 9/21 Shane: hand-off promise = 'Erin will text you back - usually within a business day' (email if no phone); ask for the cell first.   // v62 9/18 Shane 'stop sending notifications in the client list': no Monday bells from chat leads (card + update + owner email only).   // v61 9/18: where-is-my-order always offers the phone lookup at track.thestickytrap.app alongside code+email.   // v60 9/18 (Shane): every STAFF alert (new order, proof approved, changes, leads, referrals, NDA copies, card failures, digest) goes to the owner inbox ONLY until the flow bugs are fixed - see ALERTS_OWNER_ONLY   // v59 9/18 SECURITY: token_rotate (PIN) - fresh token on every open + recently archived order, current-stage email re-sent so links work; the tracker snapshots that leaked tokens are gone for good.   // v58 9/18: staff orders list carries track_url (the tokened client link) so the console can print the QR label.   // v57 9/18 foreman notes: phone lookup returns code/stage/due only + 'track_link' emails the real link; deals support "match":"Flat" (texture at the Flat price at that quantity) in the cart re-price.   // v56 9/18 Shane: find my orders by PHONE (read-only list; approve/pay still need the tokened link) - track&p=   // v55 9/18: tracker links -> https://track.thestickytrap.app/ (the tracker's own front door; forwards to /track/ on the app origin so push keeps working).   // v54 9/17 Shane: 'no deposits - art assessed free, agreed orders paid in full' - wording; Payment received email says so.   // v53 9/17 October promo: deals honor 'from', and a deal price is the better of band or deal (never stacked).   // v52 9/17: 'NUDGED <customer>' replies to the Jobs today email are picked up hourly (nudgedReplies_) so the reorder list clears itself.   // v51 9/17 bot editor: the hourly stall email (24 h proof / 72 h press) is OFF by default - the Daily Pulse 'Jobs today' email is the one stall list; set NUDGE_STALE=on to bring it back. v50 9/17 New Orders Intake (Shane): 'Quote sent' -> 'Invoice sent' (the invoice is the quote)   // bump with every paste; ?ping=1 reports it so the deployed version can be checked from outside
+var CODE_VERSION = 79;   // v79 11/24 Shane: survey sheet contact (person) column.   // v78 11/24 Shane: survey sheet gets the client name as on the invoice.   // v77 11/20 Shane: low survey -> follow-up thread post (+@Shane), archived line -> client row; survey_rows (PIN) for the monthly summary.   // v76 11/18 'survey' POST action: post-order survey page -> tab 'Client Survey' + low scores to Monday (@Tanda @Erin).   // v75 9/24 Shane 'when the status is switched it auto changes the date so it stays live and current': `order_stage` now accepts `due` and writes it alongside the move, logging the change in history. The tracker was showing whatever due date the order was CREATED with, so it drifted from the spec. `order_update` always accepted `due`; nothing ever sent it. We only write the date the caller supplies - never invent or shift one.   // v74 9/24 Shane on who answers a hand-off: the promise is no longer 'Erin will text you back' - it is 'a team member will get back to you within one business day, by phone or email, whichever you prefer', and on a Saturday or Sunday it adds that we are closed weekends so it will be Monday. The bot now asks how they would rather be reached instead of assuming a text.   // v73 9/23 Shane 'build it': `chats` action (PIN only) reads the chat log, ratings and hand-offs back out - written since v1, never read, so nobody has ever seen what customers actually ask. Device ids are hashed to 6 chars in the payload; answers trimmed to 400. Feeds Downloads\\chat_review.py.   // v72 9/23 Shane 'mirror need art too': second park stage `need_art` ('We need your art') - same shape as v71's waiting: not in STAGE_ORDER, exempt from only_forward, and a client-mail milestone. Wording matches the art_nudge mail so a client hears one message, not two.   // v71 9/23 Shane 'add the waiting on client stage to the tracker': new stage `waiting` ('Waiting on you') - a PARK, not a rung: not in STAGE_ORDER so it never shows as a step on the client's ladder, exempt from only_forward so the team can park a job from wherever it is, and a client-mail milestone because it exists precisely when we need something from them (client mail is still OFF, so nothing sends).   // v70 9/22 Shane 'turn off emails to clients until i figure updates and tracking out': CLIENT_MAIL_OFF - no stage email, no push, no console Resend, no phone-lookup link email. Staff/owner alerts and the signed NDA copy are untouched. Back on with Script Property CLIENT_MAIL=on, no redeploy.   // v69 9/22 CLIENT NOTICE POLICY (Shane, via the Monday & Square handoff - Budding Bliss got 5 automated emails in an hour): a client is emailed ONLY when we need something from them - invoice sent (pay), proof sent (approve), ready/shipped (collect). Everything else is page-only. Max ONE client email per order per day. order_stage takes silent:true, notify accepts 'none', and an order built from an invoice does not get a new-order email.   // v68 9/22 Shane 'delete the reauth flow': the re-authorization path is gone - action, handler, the 6-day hold-expiry emailer, the tracker button and the cart screen. It only existed to rescue the 7-day hold that v67 removed. A failed charge is now just a declined card at checkout.   // v67 9/22 Shane ('if a card is run it is authorized and charged - its not contingent on a proof being done. what if that proof required design work?'): app card orders are CAPTURED at order time (autocomplete:true). No 7-day hold, no expiry, no re-auth chase. Refunds are manual in Square: what they paid less design/pre-press/proofing already done, and nothing once it is on the press.   // v66 9/22 Shane ('monday is just on hold while we restructure it'): MONDAY_HOLD - the bot stops writing to Monday. Chat leads still land in the leads sheet and the ATTN ERIN email; no card, no update. Flip MONDAY_HOLD to false (or set Script Property MONDAY_HOLD=off) when the restructure is done.   // v65 9/21 Shane: 'for the time being do not send anything to erinnomids - send it to thestickytrap gmail to her attention': chat leads -> owner inbox + thestickytrap@ with ATTN ERIN in the subject.   // v64 9/21 Shane 'leads to Erin too': chat leads (hand-off + lead_phone) go to the owner AND Erin; every other alert stays owner-only.   // v63 9/21 Shane: hand-off promise = 'Erin will text you back - usually within a business day' (email if no phone); ask for the cell first.   // v62 9/18 Shane 'stop sending notifications in the client list': no Monday bells from chat leads (card + update + owner email only).   // v61 9/18: where-is-my-order always offers the phone lookup at track.thestickytrap.app alongside code+email.   // v60 9/18 (Shane): every STAFF alert (new order, proof approved, changes, leads, referrals, NDA copies, card failures, digest) goes to the owner inbox ONLY until the flow bugs are fixed - see ALERTS_OWNER_ONLY   // v59 9/18 SECURITY: token_rotate (PIN) - fresh token on every open + recently archived order, current-stage email re-sent so links work; the tracker snapshots that leaked tokens are gone for good.   // v58 9/18: staff orders list carries track_url (the tokened client link) so the console can print the QR label.   // v57 9/18 foreman notes: phone lookup returns code/stage/due only + 'track_link' emails the real link; deals support "match":"Flat" (texture at the Flat price at that quantity) in the cart re-price.   // v56 9/18 Shane: find my orders by PHONE (read-only list; approve/pay still need the tokened link) - track&p=   // v55 9/18: tracker links -> https://track.thestickytrap.app/ (the tracker's own front door; forwards to /track/ on the app origin so push keeps working).   // v54 9/17 Shane: 'no deposits - art assessed free, agreed orders paid in full' - wording; Payment received email says so.   // v53 9/17 October promo: deals honor 'from', and a deal price is the better of band or deal (never stacked).   // v52 9/17: 'NUDGED <customer>' replies to the Jobs today email are picked up hourly (nudgedReplies_) so the reorder list clears itself.   // v51 9/17 bot editor: the hourly stall email (24 h proof / 72 h press) is OFF by default - the Daily Pulse 'Jobs today' email is the one stall list; set NUDGE_STALE=on to bring it back. v50 9/17 New Orders Intake (Shane): 'Quote sent' -> 'Invoice sent' (the invoice is the quote)   // bump with every paste; ?ping=1 reports it so the deployed version can be checked from outside
 var SHOP_EMAIL = PropertiesService.getScriptProperties().getProperty('SHOP_EMAIL') || 'thestickytrap@gmail.com';
 var ALERTS_OWNER_ONLY = true;   // v60 Shane 9/18: 'do not send any alerts to thestickytrap gmail for now ... send to fm holdings only' - flip to false to restore the shop inbox + NUDGE_TO
 var LEADS_TO = SHOP_EMAIL;   // v65: chat leads land in the shop inbox marked ATTN ERIN (Shane 9/21: nothing to erinnomids for now); every other alert stays owner-only
@@ -217,6 +217,7 @@ function doPost(e) {
   if (body.action === 'award') { try { return out_(awardIn_(body)); } catch (err) { return out_({ ok: false, error: String(err).slice(0, 200) }); } }               // v44: verify / review awards
   if (body.action === 'awards_ack') { try { return out_(awardsAck_(body)); } catch (err) { return out_({ ok: false, error: String(err).slice(0, 200) }); } }
   if (body.action === 'proof_upload') { try { return out_(proofUpload_(body)); } catch (err) { return out_({ ok: false, error: String(err).slice(0, 200) }); } }     // v46: console attaches a proof image -> Drive -> tracker page
+  if (body.action === 'survey_rows') { try { return out_(surveyRows_(body)); } catch (err) { return out_({ ok: false, error: String(err).slice(0, 200) }); } }   // v77: monthly summary (PIN)
   if (body.action === 'survey') { try { return out_(surveyIn_(body)); } catch (err) { return out_({ ok: false, error: String(err).slice(0, 200) }); } }           // v76: post-order survey page thestickytrap.app/survey/
   if (body.action === 'score_delete') { try { return out_(scoreDelete_(body)); } catch (err) { return out_({ ok: false, error: String(err).slice(0, 200) }); } }     // v47: remove a test player's scores (PIN)
 
@@ -1623,9 +1624,35 @@ function pushOrder_(o, title, body) {   // fire-and-forget; dead tokens are swit
 // v76 2026-11-18 (Shane via Meetings/Plaud + App handoff): post-order survey from thestickytrap.app/survey/?r=<stars>&o=<invoice>.
 // One row per answer in tab 'Client Survey' (chat store). Same invoice + same answer within 10 min = no new row; global cap per minute.
 // Low score (No, or 3 stars or fewer): Monday update on that invoice's Orders Tracking line, real @Tanda + @Erin mentions, status line first.
-var SURVEY_COLS = ['date', 'invoice', 'happy', 'stars', 'comment', 'monday'];
-var SURVEY_TAG = [{ id: '79088220', type: 'User' }, { id: '99281761', type: 'User' }];   // Tanda, Erin Pipkens
-function surveySheet_() { var ss = ss_(), sh = ss.getSheetByName('Client Survey'); if (!sh) { sh = ss.insertSheet('Client Survey'); sh.appendRow(SURVEY_COLS); sh.setFrozenRows(1); } return sh; }
+var SURVEY_COLS = ['date', 'invoice', 'client', 'contact', 'happy', 'stars', 'comment', 'monday'];
+var SURVEY_TAG = [{ id: '79088220', type: 'User' }, { id: '99281761', type: 'User' }, { id: '72735221', type: 'User' }];   // Tanda, Erin Pipkens, Shane (The Sticky Trap) - v77
+var SURVEY_CLIENTS = '18432055732';   // Clients board
+function surveySheet_() { var ss = ss_(), sh = ss.getSheetByName('Client Survey'); if (!sh) { sh = ss.insertSheet('Client Survey'); sh.appendRow(SURVEY_COLS); sh.setFrozenRows(1); }
+  if (String(sh.getRange(1, 3).getValue()) !== 'client') { sh.insertColumnAfter(2); sh.getRange(1, 3).setValue('client'); }   // v78: client name as it appears on the invoice
+  if (String(sh.getRange(1, 4).getValue()) !== 'contact') { sh.insertColumnAfter(3); sh.getRange(1, 4).setValue('contact'); }   // v79: the person
+  return sh; }
+function surveyContact_(o) {   // v79: person on the order, from the tracker store
+  var out = '';
+  if (o) try { var ss = ss_(); ['orders', 'orders_archive'].forEach(function (n) { var sh = ss.getSheetByName(n), f = !out && sh && findOrder_(sh, o); if (f) out = String(f.o.name || ''); }); } catch (e) {}
+  return out;
+}
+// v78 2026-11-24 (Shane): the Monday line's invoice column reads '<Client> NNN-XX' exactly like the invoice; archived line -> tracker store
+function surveyClient_(o) {
+  if (!o) return '';
+  try {
+    var d = csMon_('query ($b: [ID!], $c: ID!, $v: CompareValue!) { boards(ids:$b){ items_page(limit:10, query_params:{rules:[{column_id:$c, compare_value:$v, operator:contains_text}]}){ items{ column_values(ids:["' + CS_COL.inv + '"]){ text } } } } }', { b: [CS_BOARD], c: CS_COL.inv, v: o });
+    var its = ((((d.data || {}).boards || [{}])[0] || {}).items_page || {}).items || [];
+    for (var i = 0; i < its.length; i++) {
+      var t = String(((its[i].column_values || [])[0] || {}).text || '').trim(), u = t.toUpperCase();
+      if (u.length > o.length + 1 && u.slice(-(o.length + 1)) === ' ' + o) return t.slice(0, -(o.length + 1)).trim();
+    }
+  } catch (e) {}
+  try {
+    var ss = ss_(), n = ['orders', 'orders_archive'];
+    for (var k = 0; k < n.length; k++) { var sh = ss.getSheetByName(n[k]), f = sh && findOrder_(sh, o); if (f && f.o.company) return String(f.o.company); }
+  } catch (e) {}
+  return '';
+}
 function surveyIn_(b) {
   var happy = String(b.happy || '').toLowerCase(), stars = Number(b.stars), o = String(b.o == null ? '' : b.o).trim();
   if (happy !== 'yes' && happy !== 'no') return { ok: false, error: 'bad_happy' };
@@ -1641,9 +1668,10 @@ function surveyIn_(b) {
   var lock = LockService.getScriptLock(); lock.waitLock(10000);
   var sh, row;
   try {
-    sh = surveySheet_(); sh.appendRow([new Date(), o, happy === 'yes' ? 'Yes' : 'No', stars, /^[=+\-@]/.test(msg) ? "'" + msg : msg, '']); row = sh.getLastRow();
+    sh = surveySheet_(); sh.appendRow([new Date(), o, '', '', happy === 'yes' ? 'Yes' : 'No', stars, /^[=+\-@]/.test(msg) ? "'" + msg : msg, '']); row = sh.getLastRow();
   } finally { lock.releaseLock(); }
   CACHE.put(dk, '1', 600);   // only after the row is written, so a failed write can be retried
+  try { var cl = surveyClient_(o); if (cl) sh.getRange(row, SURVEY_COLS.indexOf('client') + 1).setValue(cl); var pn = surveyContact_(o); if (pn) sh.getRange(row, SURVEY_COLS.indexOf('contact') + 1).setValue(pn); } catch (e) {}
   if (happy === 'no' || stars <= 3) {
     var res = '';
     try { res = surveyMonday_(o, happy, stars, msg); } catch (e) { res = 'ERR ' + String(e).slice(0, 150); }
@@ -1652,28 +1680,71 @@ function surveyIn_(b) {
   return { ok: true };
 }
 function surveyEsc_(t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\n/g, '<br>'); }
-function surveyMonday_(o, happy, stars, msg) {   // reads the row just written: invoice, yes/no, stars, comment
+function surveyMonday_(o, happy, stars, msg) {   // v77: order line (even if found via the tracker), archived -> client's Clients row, else owner email
   if (!PROP.getProperty('MONDAY_TOKEN')) return 'no token';
-  var item = '';
+  var item = '', company = '', where = 'order';
   if (o) {
-    // the link carries the bare code (NNN-XX); the line's invoice column reads '<Client> NNN-XX' -> contains, then exact code match
-    var d = csMon_('query ($b: [ID!], $c: ID!, $v: CompareValue!) { boards(ids:$b){ items_page(limit:10, query_params:{rules:[{column_id:$c, compare_value:$v, operator:contains_text}]}){ items{ id column_values(ids:["' + CS_COL.inv + '"]){ text } } } } }', { b: [CS_BOARD], c: CS_COL.inv, v: o });
-    var its = ((((d.data || {}).boards || [{}])[0] || {}).items_page || {}).items || [];
-    var re = new RegExp('(^|[^A-Z0-9])' + o.replace(/-/g, '\-') + '($|[^A-Z0-9])', 'i');
-    its = its.filter(function (x) { return re.test(((x.column_values || [])[0] || {}).text || ''); });
-    if (its.length) item = its[0].id;
+    try {   // the tracker store knows the code's Monday line + company, archived lines included
+      var ss = ss_();
+      ['orders', 'orders_archive'].forEach(function (n) {
+        if (item) return; var sh = ss.getSheetByName(n); if (!sh) return;
+        var f = findOrder_(sh, o); if (f) { item = String(f.o.monday_item || ''); company = String(f.o.company || f.o.name || ''); }
+      });
+    } catch (e) {}
+    if (!item) {   // the link carries the bare code (NNN-XX); the line's invoice column reads '<Client> NNN-XX' -> contains, then exact code match
+      var d = csMon_('query ($b: [ID!], $c: ID!, $v: CompareValue!) { boards(ids:$b){ items_page(limit:10, query_params:{rules:[{column_id:$c, compare_value:$v, operator:contains_text}]}){ items{ id name column_values(ids:["' + CS_COL.inv + '"]){ text } } } } }', { b: [CS_BOARD], c: CS_COL.inv, v: o });
+      var its = ((((d.data || {}).boards || [{}])[0] || {}).items_page || {}).items || [];
+      var re = new RegExp('(^|[^A-Z0-9])' + o.replace(/-/g, '\\-') + '($|[^A-Z0-9])', 'i');
+      its = its.filter(function (x) { return re.test(((x.column_values || [])[0] || {}).text || ''); });
+      if (its.length) { item = its[0].id; if (!company) company = String(its[0].name || '').replace(new RegExp('\\s*' + o.replace(/-/g, '\\-') + '.*$', 'i'), ''); }
+    }
+    if (item) {   // archived / deleted line: nobody reads it -> the client's row on Clients
+      var st = csMon_('{ items(ids:[' + item + ']){ state } }');
+      var stt = ((((st.data || {}).items) || [])[0] || {}).state;
+      if (stt !== 'active') { item = ''; }
+    }
+    if (!item && company) { item = surveyClientRow_(company); if (item) where = 'client'; }
   }
-  var head = '<b>Not an order - client survey answer' + (o ? ' on ' + o : ' (no invoice on the link)') + ':</b> ' + (happy === 'yes' ? 'happy' : 'NOT happy') + ', ' + stars + ' of 5 stars.';
-  var text = head + '<br>Comment: ' + (msg ? surveyEsc_(msg) : '(none)');
-  if (!item) {   // no Orders Tracking line to post on: owner inbox (alerts policy) so it is never lost
-    try { GmailApp.sendEmail(notifyTo_(), 'LOW SURVEY - ' + (o || 'no invoice') + ' - ' + stars + ' stars', text.replace(/<br>/g, '\n').replace(/<[^>]+>/g, '') + '\n\nNo Orders Tracking line found for this invoice. For Tanda + Erin.', { name: 'Sticky Trap App' }); } catch (e) { mailErr_(e); }
+  var e = surveyEsc_;
+  var body = '<p><b>Not an order - client survey: ' + (happy === 'yes' ? 'happy' : 'NOT happy') + ', ' + stars + ' of 5 stars.</b></p>'
+    + '<h2>' + e(o ? (company ? company + ' ' : '') + o : 'Survey (no invoice on the link)') + '</h2>'
+    + '<p>- Happy: ' + (happy === 'yes' ? 'Yes' : 'No') + '</p><p>- Stars: ' + stars + ' of 5</p>'
+    + '<p>- Comment: ' + (msg ? e(msg) : '(none)') + '</p>'
+    + (where === 'client' ? '<p>- The order line is archived, so this is on the client row.</p>' : '')
+    + '<p><b>Follow-up needed:</b> reach out to the client and start the conversation.</p>'
+    + '<p>- Reply in this thread: who reached out, when, how (call / text / email), what they said, what we are doing about it.</p>';
+  if (!item) {   // nowhere on Monday: owner inbox (alerts policy) so it is never lost
+    try { GmailApp.sendEmail(notifyTo_(), 'LOW SURVEY - ' + (o || 'no invoice') + ' - ' + stars + ' stars', body.replace(/<\/p>|<\/h2>/g, '\n').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>') + '\nNo Monday line or client row found. For Tanda + Erin.', { name: 'Sticky Trap App' }); } catch (x) { mailErr_(x); }
     return 'no line - emailed';
   }
   var r = UrlFetchApp.fetch('https://api.monday.com/v2', { method: 'post', contentType: 'application/json', muteHttpExceptions: true,
     headers: { Authorization: PROP.getProperty('MONDAY_TOKEN'), 'API-Version': '2025-10' },
-    payload: JSON.stringify({ query: 'mutation ($i: ID!, $t: String!, $m: [UpdateMention]) { create_update(item_id:$i, body:$t, mentions_list:$m){ id } }', variables: { i: String(item), t: text, m: SURVEY_TAG } }) });
+    payload: JSON.stringify({ query: 'mutation ($i: ID!, $t: String!, $m: [UpdateMention]) { create_update(item_id:$i, body:$t, mentions_list:$m){ id } }', variables: { i: String(item), t: body, m: SURVEY_TAG } }) });
   var j = JSON.parse(r.getContentText()); if (j.errors || j.error_message) throw new Error('Monday: ' + JSON.stringify(j.errors || j.error_message).slice(0, 150));
-  return 'posted ' + item;
+  return 'posted ' + where + ' ' + item;
+}
+function surveyClientRow_(company) {   // same matching as orders_board.find_client: exact, then whole-word contains, shortest name
+  var norm = function (x) { return String(x || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); };
+  var want = norm(company); if (!want) return '';
+  var d = csMon_('{ boards(ids:[' + SURVEY_CLIENTS + ']){ items_page(limit:500){ items{ id name } } } }');
+  var rows = ((((d.data || {}).boards || [{}])[0] || {}).items_page || {}).items || [];
+  var ex = rows.filter(function (r) { return norm(r.name) === want; }); if (ex.length) return ex[0].id;
+  var w = function (a, b) { return !!a && new RegExp('(^| )' + a + '( |$)').test(b); };   // norm() leaves only [a-z0-9 ], nothing to escape
+  var part = rows.filter(function (r) { var n = norm(r.name); return w(want, n) || w(n, want); }).sort(function (a, b) { return a.name.length - b.name.length; });
+  return part.length ? part[0].id : '';
+}
+// v77: PC-side monthly summary (survey_report.py) reads the rows back - PIN only
+function surveyRows_(b) {
+  if (!pinOk_(b.pin)) return { ok: false, error: 'denied' };
+  if (!ss_().getSheetByName('Client Survey')) return { ok: true, rows: [] };
+  var sh = surveySheet_(), v = sh.getDataRange().getValues().slice(1), dropped = 0;
+  if (b.drop_tests === true) {   // v79: only our own test rows
+    for (var i = v.length - 1; i >= 0; i--) if (/^(claude test|test from app session)/i.test(String(v[i][6] || ''))) { sh.deleteRow(i + 2); v.splice(i, 1); dropped++; }
+  }
+  if (b.contacts) v.forEach(function (r, i) { var c = b.contacts[String(r[1])]; if (c) { r[3] = String(c).slice(0, 80); sh.getRange(i + 2, 4).setValue(r[3]); } });   // PC sends the name on the invoice
+  v.forEach(function (r, i) { if (r[1] && !r[3]) { r[3] = surveyContact_(String(r[1])); if (r[3]) sh.getRange(i + 2, 4).setValue(r[3]); } });
+  v.forEach(function (r, i) { if (r[1] && !r[2]) { r[2] = surveyClient_(String(r[1])); if (r[2]) sh.getRange(i + 2, 3).setValue(r[2]); } });   // v78: fill any blank client
+  return { ok: true, dropped: dropped, rows: v.map(function (r) { return { date: r[0] instanceof Date ? r[0].toISOString() : String(r[0]), invoice: String(r[1]), client: String(r[2] || ''), contact: String(r[3] || ''), happy: String(r[4]), stars: Number(r[5]) || 0, comment: String(r[6] || ''), monday: String(r[7] || '') }; }) };
 }
 
 // v44: 'How did we do?' - customer thumbs on a completed order. Down votes with a note email the shop so someone calls.
