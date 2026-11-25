@@ -1,7 +1,31 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-25",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-11-25",
+      "label": "Morning Brief",
+      "title": "White House Presses Congress to Save Hemp CBD Ahead of Dec. 11 Ban as South Carolina Clashes Over Medical Marijuana Compliance Nationally; Psychedelic Alpha Flags Ibogaine and VA Readiness",
+      "top": "Nationally, the White House asked Congress to include protections for nonintoxicating hemp-derived CBD products in any year-end funding package ahead of the Dec. 11 deadline when a new 0.4-milligram-per-container THC cap and total-THC standard take effect, while leaving out protection for hemp-derived THC; the request drew pushback from more than a dozen Senate Republicans, including Sens. Tom Cotton, Ted Budd and Pete Ricketts, who urged President Trump not to support any delay, and House Oversight Chair James Comer said he doesn't expect a standalone hemp bill before the deadline. In South Carolina, the Department of Public Health told GOP state Sen. Tom Davis it will respond within 30 days to his letter accusing the agency of violating a 1980 state law requiring a medical marijuana program now that federal rescheduling has taken effect, though acting director Dr. Brannon Traxler stopped short of agreeing with his reading of the law. Psychedelic Alpha's newest bulletin reports Canada is outpacing the U.S. on ibogaine access via real-world data from Mexico-based clinic operator Beond, psilocybin NDA filer Usona Institute pledged not to use pharmaceutical sales reps, a new survey found a third of Spravato prescribers drive 80% of volume, and the bulletin questions whether the VA will be ready to expand psychedelic therapy access for veterans. No Michigan-specific cannabis story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "The White House asked Congress to include language protecting 'fair treatment' of nonintoxicating hemp-derived CBD products in any year-end funding package ahead of the Dec. 11 deadline for a new 0.4-mg-per-container THC cap and total-THC standard, without proposing specific limits or protection for hemp-derived THC; more than a dozen Senate Republicans urged President Trump not to back any delay, and Rep. James Comer said he doesn't expect a standalone hemp bill to pass before Dec. 11.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/white-house-pushes-hemp-regulations-without-specifics-newsletter-november-25-2026"
+        },
+        {
+          "text": "South Carolina's Department of Public Health pledged to respond within 30 days to a letter from GOP state Sen. Tom Davis accusing the agency of violating a 1980 law requiring it to implement a medical marijuana program now that federal marijuana rescheduling has taken effect; acting DPH director Dr. Brannon Traxler stopped short of endorsing Davis's reading of the statute, and Davis has separately asked Attorney General Alan Wilson for a formal opinion.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/south-carolina-health-officials-promise-to-address-senators-medical-marijuana-access-concerns-within-30-days"
+        },
+        {
+          "text": "Psychedelic Alpha's latest bulletin reports Canada is outpacing the U.S. on ibogaine access, aided by real-world data from Beond, an Austin-based company running ibogaine clinics in Mexico; psilocybin NDA filer Usona Institute pledged not to deploy pharmaceutical sales representatives if approved, a new survey found a third of Spravato (esketamine) prescribers drive 80% of prescribing volume, and the bulletin questions whether the VA will be ready to expand psychedelic-therapy access for veterans.",
+          "source": "Psychedelic Alpha",
+          "url": "https://psychedelicalpha.com/news/p%CE%B1-psychedelic-bulletin-235-canada-outpaces-u-s-on-ibogaine-usona-pledges-no-sales-reps-a-third-of-spravato-prescribers-drive-80-of-volume-will-the-va-be-ready/"
+        }
+      ]
+    },
     {
       "date": "2026-11-24",
       "label": "Morning Brief",
