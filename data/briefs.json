@@ -1,7 +1,31 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-11-26",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-11-26",
+      "label": "Morning Brief",
+      "title": "D.C. Circuit Pauses DEA's Nov. 29 Medical Marijuana Supply Cutoff as Third Lawsuit Challenges Registration Rollout; White House Presses Congress on Hemp CBD Nationally",
+      "top": "Nationally, the U.S. Court of Appeals for the D.C. Circuit issued an administrative stay on Nov. 25 blocking DEA enforcement of an Oct. 30 guidance that would have cut state-licensed medical marijuana businesses lacking federal 'Timely Applicant' registration off from their supply partners starting Nov. 29, even as the Justice Department keeps pressing the court to reject a broader emergency stay sought by the companies; separately, Pennsylvania-based PennAlt Organics filed a third lawsuit over the registration rollout, saying the DEA built a dispensary-only registration portal with no equivalent process for manufacturers and distributors, and warning it will lose nearly all of its dispensary customers if relief doesn't come before Nov. 29. The White House also asked Congress to protect nonintoxicating hemp-derived CBD products in any year-end funding bill ahead of the Dec. 11 hemp-THC deadline, drawing pushback from more than a dozen Senate Republicans. No Michigan-specific cannabis story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "The U.S. Court of Appeals for the D.C. Circuit issued an administrative stay on Nov. 25 blocking enforcement of the DEA's Oct. 30 guidance that would have forced state-licensed medical marijuana businesses to cut off commercial ties with partners lacking federal registration by Nov. 29; the stay lets 'Timely Applicant' businesses keep transacting with state-licensed partners for now, as the Justice Department continues urging the court to reject the broader emergency stay the companies are seeking.",
+          "source": "The Marijuana Herald",
+          "url": "https://themarijuanaherald.com/2026/11/court-dea-marijuana/"
+        },
+        {
+          "text": "Pennsylvania medical cannabis company PennAlt Organics filed a third lawsuit challenging the DEA's rescheduling-related registration rollout, arguing the agency built a dispensary-specific registration portal and application form but gave manufacturers and distributors no comparable way to register; PennAlt's manufacturer application has been pending since on or about Nov. 6, and the company warns it will lose nearly all of its dispensary customers if relief doesn't come before the Nov. 29 deadline.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/deas-medical-marijuana-business-restrictions-under-rescheduling-are-now-facing-a-third-lawsuit"
+        },
+        {
+          "text": "The White House asked Congress to include language protecting 'fair treatment' of nonintoxicating hemp-derived CBD products in any year-end funding package ahead of the Dec. 11 deadline for a new 0.4-mg-per-container THC cap and total-THC standard, without proposing specific limits or protection for hemp-derived THC; more than a dozen Senate Republicans, including Sens. Tom Cotton, Ted Budd and Pete Ricketts, urged President Trump not to back any delay, and Rep. James Comer said he doesn't expect a standalone hemp bill to pass before Dec. 11.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/white-house-pushes-hemp-regulations-without-specifics-newsletter-november-25-2026"
+        }
+      ]
+    },
     {
       "date": "2026-11-25",
       "label": "Morning Brief",
