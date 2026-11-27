@@ -1,7 +1,42 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-11-27",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-11-27",
+      "label": "Morning Brief",
+      "title": "Michigan Grower Hello Farms' Contract Loss Echoes as DEA's Medical Marijuana Stay Pulls In Utah Nationally; Sweet Flower Strike Averted, Jushi Expands Into Illinois",
+      "top": "In Michigan, MITechNews reported Nov. 25 that the Sixth Circuit's Nov. 17 refusal to rehear Hello Farms' suit against Curaleaf subsidiaries leaves intact a precedent that federal courts can't enforce marijuana supply contracts, voiding Hello Farms' $31.8 million jury verdict and raising new doubts about contract enforceability for cannabis businesses across the circuit's four states, including Michigan, as Hello Farms is reportedly weighing a Supreme Court appeal. Nationally, Utah joined North Dakota and West Virginia in a Nov. 24 amicus brief backing cannabis companies fighting DEA's Oct. 30 medical-marijuana supply-chain guidance, with Utah Attorney General Derek Brown warning the rule would split the state's market into cultivators and pharmacies barred from dealing with each other; the Salt Lake Tribune detailed the stakes Nov. 26, a day after the D.C. Circuit's administrative stay paused the rule ahead of its Nov. 29 deadline without ruling on the merits. In cannabis business news, Los Angeles retailer Sweet Flower reached a tentative contract with UFCW Local 770 workers at its six dispensaries, averting a threatened strike, while multistate operator Jushi Holdings announced Nov. 24 it's acquiring an Illinois cultivation and processing facility for $6.5 million to become vertically integrated in a sixth state. Separately, a New York court ordered the city of Utica to restore pay to firefighter-paramedic Ryan Quinn, suspended after testing positive for cannabis metabolites, though the ruling turned on a workplace-injury statute rather than Utica's underlying medical-marijuana policy dispute.",
+      "local": [
+        {
+          "text": "The Sixth Circuit's Nov. 17 denial of Hello Farms' bid to rehear its case against Curaleaf subsidiaries is drawing fresh scrutiny of marijuana contract enforceability in Michigan, MITechNews reported Nov. 25; the denial leaves in place a September ruling that voided a $31.8 million jury verdict by holding federal courts can't enforce a cannabis supply agreement because doing so would require enforcing conduct federal law prohibits, a precedent now binding on marijuana businesses in the Sixth Circuit's four states, including Michigan.",
+          "source": "MITechNews",
+          "url": "https://mitechnews.com/news/marijuana-business/michigan-cannabis-grower-loses-31-8-million-verdict-are-marijuana-business-contracts-enforceable/"
+        }
+      ],
+      "national": [
+        {
+          "text": "Utah joined North Dakota and West Virginia in a Nov. 24 amicus brief backing cannabis companies' bid to block DEA's Oct. 30 medical-marijuana supply-chain guidance, with Utah Attorney General Derek Brown warning the rule would split the state's market into cultivators and pharmacies barred from dealing with each other once the Nov. 29 deadline hit; the D.C. Circuit's Nov. 25 administrative stay, which the Salt Lake Tribune detailed Nov. 26, has paused that threat for now without ruling on the merits.",
+          "source": "The Salt Lake Tribune",
+          "url": "https://www.sltrib.com/news/politics/2026/11/26/donald-trumps-attempt-make/"
+        },
+        {
+          "text": "A New York state court ordered the city of Utica to restore the salary of firefighter-paramedic Ryan Quinn, who was suspended without pay after testing positive for cannabis metabolites, the Fire Law Blog reported Nov. 24; the ruling rested on a separate statute protecting firefighters injured on duty rather than deciding the city's underlying medical-marijuana dispute, which remains pending in Quinn and a colleague's broader suit against Utica's drug policy.",
+          "source": "Fire Law Blog",
+          "url": "https://firelawblog.com/2026/11/24/ny-court-orders-restoration-of-pay-to-firefighter-suspended-for-marijuana-use/"
+        },
+        {
+          "text": "Multistate operator Jushi Holdings announced Nov. 24 that a subsidiary agreed to acquire a cannabis cultivation and processing facility in Illinois, along with related licenses and other assets, for $6.5 million in cash, a deal the company says will make Illinois its sixth vertically integrated state and supply its four existing BEYOND/HELLO dispensaries there.",
+          "source": "GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/11/24/3409177/0/en/jushi-holdings-inc-provides-business-updates.html"
+        },
+        {
+          "text": "Los Angeles cannabis retailer Sweet Flower reached a tentative contract agreement with UFCW Local 770 covering workers at its six dispensaries, averting a threatened unfair-labor-practice strike after members had voted Nov. 13 to authorize one; the deal, reported Nov. 26, still needs a membership ratification vote before taking effect.",
+          "source": "MMJ Daily",
+          "url": "https://www.mmjdaily.com/article/9896362/sweet-flower-dispensary-workers-secure-tentative-contract-after-strike-authorization-vote/"
+        }
+      ]
+    },
     {
       "date": "2026-11-26",
       "label": "Morning Brief",
