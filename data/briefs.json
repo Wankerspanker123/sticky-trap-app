@@ -1,7 +1,31 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-11-28",
+      "label": "Morning Brief",
+      "title": "GOP Senators Float Hemp Ban Carveouts for Veterans as Organigram-Aurora Set Dec. 23 Merger Vote Nationally; Swedish Trial Finds Psilocybin Eases Depression Within 48 Hours",
+      "top": "Nationally, Republican Sens. Ted Budd and Pete Ricketts — two of the Senate's most vocal advocates for letting the Dec. 11 federal hemp-derived THC ban take effect without delay — floated carve-outs that would preserve legal access for veterans and seniors as a compromise, Marijuana Moment reported Nov. 27, though the senators offered no bill text or detail on which products would qualify or how buyers would be verified. In cannabis business news, Organigram Global and Aurora Cannabis filed a joint management information circular and scheduled Dec. 23 virtual shareholder votes on their arrangement agreement, under which Aurora shareholders can elect C$7.80 in cash, 5.8626 Organigram shares, or a mix of both, with both boards unanimously recommending the deal and the companies targeting a January 2027 close pending shareholder, court and regulatory approval in Canada and Germany. In psychedelics research, Sweden's Karolinska Institutet reported results from the country's first randomized, double-blind psilocybin trial for depression, finding that a single 25-milligram dose began easing symptoms within 48 hours among 35 adults with recurrent moderate-to-severe depression, with 53% of psilocybin recipients in remission at six weeks versus an active-placebo group given niacin. No Michigan-specific cannabis story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "Republican Sens. Ted Budd and Pete Ricketts, two of the Senate's most vocal advocates for letting the Dec. 11 federal hemp-derived THC ban take effect without delay, are now floating carve-outs that would preserve legal access for veterans and seniors as a compromise; Budd told reporters the senators are still working out details, and no bill text has been released specifying which products would qualify or how buyers would be verified.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/anti-hemp-gop-senators-float-carveouts-for-veterans-and-seniors-to-keep-legal-access-as-compromise-to-outright-ban/"
+        },
+        {
+          "text": "Organigram Global and Aurora Cannabis filed a joint management information circular and scheduled Dec. 23 virtual shareholder votes on their arrangement agreement, under which Aurora shareholders can elect C$7.80 in cash, 5.8626 Organigram shares, or a mix of C$3.75 cash plus 3.0431 Organigram shares, subject to proration; both boards unanimously recommend the deal, and the companies are targeting a January 2027 close pending shareholder, court and regulatory approval in Canada and Germany.",
+          "source": "StreetInsider",
+          "url": "https://www.streetinsider.com/Corporate+News/Organigram+and+Aurora+file+merger+circular+ahead+of+Dec.+23+vote/27403743.html"
+        },
+        {
+          "text": "Researchers at Sweden's Karolinska Institutet reported results from the country's first randomized, double-blind trial of psilocybin for depression, finding that a single 25-milligram dose began easing symptoms within 48 hours in a cohort of 35 adults with recurrent moderate-to-severe depression, with 53% of psilocybin recipients in remission at six weeks compared with an active-placebo group given niacin.",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm"
+        }
+      ]
+    },
     {
       "date": "2026-11-27",
       "label": "Morning Brief",
