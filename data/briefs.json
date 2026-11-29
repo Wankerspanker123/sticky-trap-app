@@ -1,7 +1,31 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-11-29",
+      "label": "Morning Brief",
+      "title": "Minnesota Vows to Keep Hemp THC Legal Past Dec. 11 Federal Ban as New Hampshire Lawmakers File 2027 Legalization Bills Nationally; Compass-Usona Psilocybin Race for First FDA Approval Intensifies",
+      "top": "Nationally, Minnesota's Office of Cannabis Management said Nov. 28 that the state will keep allowing hemp-derived THC product sales under state law even after the federal government's new 0.4-milligram-per-container total-THC standard takes effect Dec. 11, with executive director Eric Taubel saying his agency is preparing for either outcome — the federal rule taking hold or Congress delaying or reversing it — and that the office has received no federal enforcement guidance, though fewer retailers will likely carry the products and some businesses may need to shift to state-chartered banks or cash-only sales. In state legislative news, a bipartisan group of New Hampshire lawmakers filed bill requests Nov. 27 for the 2027 session to legalize recreational marijuana, expand the state's medical cannabis program, and create a medical psilocybin program along with state participation in ibogaine clinical-research trials, though Gov. Kelly Ayotte, who opposes legalization and won re-election this month, is expected to object, and no bill text has been drafted yet. In psychedelics news, coverage out Nov. 26 detailed an intensifying race between Compass Pathways and Usona Institute to become the first company with an FDA-approved psilocybin drug, with Compass's completed New Drug Application for COMP360 in treatment-resistant depression facing competition from Usona's reported filing for a broader major-depressive-disorder indication, as both hold FDA priority-review vouchers amid uncertainty over whether that expedited review track remains intact. No Michigan-specific cannabis story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "Minnesota's Office of Cannabis Management said the state will continue allowing hemp-derived THC product sales under state law even after the federal government's new 0.4-milligram-per-container total-THC standard takes effect Dec. 11; executive director Eric Taubel said his agency is preparing for either outcome — the federal rule taking hold or Congress delaying or reversing it — and that OCM has received no federal guidance on enforcement, though fewer retailers will likely carry the products and some businesses may need to shift to state-chartered banks or cash-only sales.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/minnesota-will-allow-continued-hemp-thc-product-sales-even-if-federal-ban-takes-effect-top-cannabis-official-says/"
+        },
+        {
+          "text": "A bipartisan group of New Hampshire lawmakers filed bill requests for the 2027 legislative session to legalize recreational marijuana, expand the state's medical cannabis program, and create a medical psilocybin program along with state participation in ibogaine clinical-research trials; Gov. Kelly Ayotte, who opposes legalization and won re-election this month, is expected to object, and no bill text has been drafted yet.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/bipartisan-new-hampshire-lawmakers-file-marijuana-legalization-and-psychedelics-bill-requests-for-2027/"
+        },
+        {
+          "text": "Coverage detailed an intensifying race between Compass Pathways and Usona Institute to become the first company with an FDA-approved psilocybin drug: Compass has completed its New Drug Application for COMP360 in treatment-resistant depression and is targeting a first-half-2027 launch, while Usona is reported to have filed for a synthetic psilocybin treatment in the broader major-depressive-disorder population; both hold FDA priority-review vouchers, though one report suggested that voucher program may be paused, which could lengthen review timelines.",
+          "source": "DistilInfo",
+          "url": "https://distilinfo.com/2026/11/26/psilocybin-drug-approval-race/"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "label": "Morning Brief",
