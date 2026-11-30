@@ -1,7 +1,26 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-11-30",
+      "label": "Morning Brief",
+      "title": "Trump Administration Asks Congress to Rewrite Hemp Definition in Spending Bill as Dec. 11 Deadline Nears; Industry Lobbying Intensifies Nationally",
+      "top": "Nationally, the Trump administration asked Congress on Nov. 30 to rewrite the federal definition of hemp-derived cannabinoid products in the government spending bill working through Congress, pushing to preserve access to full-spectrum CBD products ahead of the Dec. 11 deadline when a stricter 0.3%-total-THC-by-weight standard and 0.4-milligram-per-container limit are set to take effect; the request has drawn opposition from Republican Sens. Ted Budd, Pete Ricketts and Tom Cotton, who favor letting the ban take effect without carve-outs. Separately, CNBC reported the same day that lobbying from the hemp industry, which the outlet put at $38.7 billion, has intensified as the deadline nears, with companies and trade groups warning that a wave of product withdrawals could follow if Congress doesn't act. No Michigan-specific cannabis story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "The Trump administration asked Congress to rewrite the federal definition of hemp-derived cannabinoid products in the government spending bill, pushing to preserve Americans' access to full-spectrum CBD products ahead of the Dec. 11 deadline when a stricter total-THC standard is set to take effect; the request has drawn opposition from Republican Sens. Ted Budd, Pete Ricketts and Tom Cotton, who favor letting the hemp ban proceed without carve-outs.",
+          "source": "Wisevoter",
+          "url": "https://wisevoter.com/world/us/2026/11/30/administration-seeks-hemp-definition-update-spending-bill"
+        },
+        {
+          "text": "CNBC reported that lobbying from the hemp industry, which the outlet estimated at $38.7 billion, has intensified as the Dec. 11 deadline for a federal ban on most hemp-derived THC products nears, with companies and trade groups warning of mass product withdrawals if Congress doesn't act in the spending bill.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html"
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "label": "Morning Brief",
