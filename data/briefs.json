@@ -1,7 +1,31 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-01",
+      "label": "Morning Brief",
+      "title": "Missouri Cannabis Industry Tops $1 Billion in Sales Tax Nationally as McConnell Presses Hemp Ban Ahead of Dec. 11 Deadline; Psyence BioMed Updates Ibogaine, Psilocybin Trials",
+      "top": "Nationally, Missouri's cannabis trade association MoCannTrade said Nov. 30 that the state's legal marijuana industry has now generated more than $1 billion in cumulative sales tax revenue for state and local governments since adult-use sales began in February 2023, with total cannabis sales in the state topping $6.2 billion to date. Marijuana Moment's Dec. 1 newsletter reported that Senate Republican Mitch McConnell, who is pushing to ban consumable hemp products containing measurable THC ahead of the Dec. 11 federal deadline, has pointed to his record supporting Kentucky tobacco farmers — including the tobacco buyout program — as evidence of his commitment to farmers, even as fellow Kentucky Republican Rand Paul and hemp advocates warn the ban would devastate the hemp industry instead. In psychedelics news, Psyence BioMed provided a corporate update Dec. 1 on its U.S. ibogaine program and its Australian psilocybin trial, which the company said has now expanded to five clinical sites, while reiterating that ibogaine, psilocybin and its other neuroplastogen compounds remain unapproved by the FDA, Health Canada, Australia's TGA and other regulators for therapeutic use. No Michigan-specific cannabis story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "Missouri's cannabis trade association MoCannTrade said the state's legal marijuana industry has generated more than $1 billion in cumulative sales tax revenue for state and local governments since adult-use sales began in February 2023, with total cannabis sales in the state topping $6.2 billion to date.",
+          "source": "News Tribune (Jefferson City)",
+          "url": "https://www.newstribune.com/news/2026/nov/30/missouri-cannabis-industry-crosses-1-billion-in/"
+        },
+        {
+          "text": "Marijuana Moment's Dec. 1 newsletter reported that Senate Republican Mitch McConnell, who is pushing to ban consumable hemp products containing measurable THC ahead of the Dec. 11 federal deadline, pointed to his record supporting Kentucky tobacco farmers, including the tobacco buyout program, as evidence of his commitment to farmers, even as fellow Kentucky Republican Rand Paul and hemp advocates warn the ban would devastate the hemp industry instead.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/senator-pushes-to-ban-hemp-while-celebrating-tobacco-newsletter-december-1-2026"
+        },
+        {
+          "text": "Psyence BioMed provided a corporate update on its U.S. ibogaine program and its Australian psilocybin trial, which the company said has now expanded to five clinical sites, while reiterating that ibogaine, psilocybin and its other neuroplastogen compounds remain unapproved by the FDA, Health Canada, Australia's TGA and other regulators for therapeutic use.",
+          "source": "GlobeNewswire",
+          "url": "https://globenewswire.com/news-release/2026/12/01/3412757/0/en/psyence-biomed-provides-corporate-update-on-u-s-ibogaine-program-and-australian-trial.html"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "label": "Morning Brief",
