@@ -1,7 +1,52 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-02",
+      "label": "Morning Brief",
+      "title": "Michigan Cannabis Sales Surge on Green Wednesday as Dispensary Launches Expungement Fund Drive; Total Wine, Rand Paul Press Congress Nationally Ahead of Dec. 11 Hemp Deadline",
+      "top": "In Michigan, Wisevoter reported Dec. 1 that recreational marijuana sales jumped sharply on Green Wednesday, the day before Thanksgiving, running nearly 74% higher than a typical Wednesday before Black Friday narrowly topped that total, and reported Dec. 2 that a Michigan cannabis retailer and the brand Wyld launched a Dec. 1-7 campaign donating $2 per qualifying product purchased at participating locations to the Great Lakes Expungement Network, which provides free expungement filings and eligibility screenings for Michiganders with past cannabis convictions. Nationally, with the federal hemp-derived THC ban's Dec. 11 deadline closing in, federal health officials told the D.C. Circuit in a Nov. 25 brief that challengers to the Trump administration's Medicare hemp-CBD coverage pilot lack standing to sue; Colorado's Department of Revenue and Department of Public Health and Environment issued guidance clarifying that the federal changes won't alter what's legal to produce, sell or buy under Colorado's own hemp law; Sen. Rand Paul renewed his push for the bipartisan Hemp Safety Enforcement Act letting states opt out of the federal ban, warning the U.S. hemp industry would otherwise be wiped out; and Total Wine & More kept pressing Congress to regulate rather than ban low-dose hemp-derived THC beverages. Separately, coverage confirmed the D.C. Circuit's administrative stay blocking DEA's Nov. 29 medical-marijuana supply-chain cutoff remains in place for now, keeping state medical cannabis supply chains intact while the court continues weighing the companies' broader emergency motions without ruling on the merits.",
+      "local": [
+        {
+          "text": "Michigan recreational marijuana sales jumped sharply on Green Wednesday, the day before Thanksgiving, running nearly 74% higher than a typical Wednesday, with Black Friday sales narrowly topping Green Wednesday's total as holiday-weekend demand surged at dispensaries statewide.",
+          "source": "Wisevoter",
+          "url": "https://wisevoter.com/world/us/mi/2026/12/01/michigan-cannabis-sales-surge-green-wednesday"
+        },
+        {
+          "text": "A Michigan cannabis retailer and the brand Wyld launched a Dec. 1-7 fundraising campaign donating $2 per qualifying product purchased at participating locations to the Great Lakes Expungement Network, which provides fee-free expungement filings and eligibility screenings statewide for people with past cannabis-related convictions.",
+          "source": "Wisevoter",
+          "url": "https://wisevoter.com/world/us/mi/2026/12/02/michigan-cannabis-expungement-fundraiser-december"
+        }
+      ],
+      "national": [
+        {
+          "text": "Federal health officials told the D.C. Circuit in a Nov. 25 brief that the anti-marijuana groups and a pharmaceutical company challenging the Trump administration's Medicare hemp-CBD coverage pilot lack standing to sue, defending the program - which lets eligible Medicare patients receive up to $500 a year in hemp-derived products under physician supervision - without the court reaching the merits of the underlying legal arguments.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/federal-health-officials-defend-trumps-hemp-cbd-medicare-coverage-plan-in-new-court-brief/"
+        },
+        {
+          "text": "Colorado's Department of Revenue and Department of Public Health and Environment issued a joint guidance memo saying the federal hemp-THC restrictions taking effect Dec. 11 won't change what's legal to produce, sell, purchase or consume under Colorado law, since the federal changes don't alter the state's own hemp definitions, registration requirements or manufacturing rules, though officials cautioned some state-compliant products may fall outside the amended federal definition.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/federal-hemp-thc-product-ban-wont-change-whats-legal-in-colorado-state-officials-says"
+        },
+        {
+          "text": "Sen. Rand Paul renewed his push for the bipartisan Hemp Safety Enforcement Act, which he introduced with Sens. Amy Klobuchar and Joni Ernst to let states and tribal governments opt out of the federal hemp-derived THC ban and regulate those products under their own programs, warning that without congressional action the entire U.S. hemp industry would be wiped out once the Dec. 11 deadline hits.",
+          "source": "Cannabis Business Times",
+          "url": "https://www.cannabisbusinesstimes.com/hemp/news/16579607/us-senator-still-plans-to-allow-states-to-opt-out-of-federal-hemp-product-ban"
+        },
+        {
+          "text": "Total Wine & More urged Congress to regulate rather than ban low-dose hemp-derived THC beverages ahead of the Dec. 11 deadline, saying lawmakers should oversee the drinks the same way alcohol is regulated; the retailer's campaign has drawn hundreds of thousands of customer messages to Congress, and the company says the beverages are its fastest-growing sales category.",
+          "source": "Wisevoter",
+          "url": "https://wisevoter.com/world/us/2026/12/02/total-wine-urges-congress-regulate-thc-beverages"
+        },
+        {
+          "text": "Coverage confirmed that the D.C. Circuit's administrative stay blocking DEA's Nov. 29 deadline for medical-marijuana 'Timely Applicant' businesses to cut off supply partners lacking federal registration remains in place, keeping state medical cannabis supply chains intact for now while the appeals court continues weighing the companies' broader emergency motions without yet ruling on the merits.",
+          "source": "Cannabis Business Times",
+          "url": "https://www.cannabisbusinesstimes.com/cannabis-rescheduling/news/16579333/deas-schedule-iii-medical-cannabis-rules-on-pause-supply-chains-remain-intact"
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "label": "Morning Brief",
