@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-03",
+      "label": "Morning Brief",
+      "title": "Fourth Circuit Vacates DEA's HHC Ban as Hemp Farmers From 13 States Press Congress Ahead of Dec. 11 Deadline Nationally; Michigan Hemp Industry Weighs Rescue Options as Usona Completes Psilocybin NDA",
+      "top": "In Michigan, MITechNews reported Dec. 2 that four potential legislative solutions are emerging in Washington that could help preserve the state's hemp industry ahead of the Dec. 11 federal THC restrictions, with iHemp Michigan co-founder Blain Bechtold warning that the restrictions as written could eliminate 80% to 95% of the state's existing CBD market. Nationally, the U.S. Court of Appeals for the Fourth Circuit ruled 2-1 on Dec. 2 in Bluestar Operations, LLC v. DEA that hexahydrocannabinol (HHC) meets the 2018 Farm Bill's definition of hemp, vacating the DEA's rule classifying HHC as a Schedule I controlled substance, with coverage of the ruling published Dec. 3 by Marijuana Moment, Cannabis Business Times, The Marijuana Herald and Wisevoter. Separately, hemp farmers from at least 13 states, including South Carolina, sent Congress a letter around Dec. 2 asking lawmakers to block the Dec. 11 THC product ban from taking effect and pass a regulatory framework instead, or, failing that, to grant a one- to two-year extension so growers can secure contracts and plant their 2027 crops. In psychedelics news, Psychedelics Today's Dec. 1 weekly policy briefing, drawing on Psychedelic Alpha reporting, said Usona Institute has completed a New Drug Application submission to the FDA for its synthetic psilocybin treatment in major depressive disorder, and that the DEA's proposed fiscal 2027 production quotas show sharp increases over unchanged 2026 levels for several psychedelics, including ibogaine (210 grams to 12,002 grams), MDMA (12,000 grams to 33,296 grams) and psilocybin (50,000 grams to 60,000 grams).",
+      "local": [
+        {
+          "text": "Four potential legislative solutions are emerging in Washington that could help preserve Michigan's hemp industry ahead of the Dec. 11 federal THC restrictions, MITechNews reported; iHemp Michigan co-founder Blain Bechtold said the restrictions as written could eliminate 80% to 95% of the state's existing CBD market, with industry-proposed fixes including age limits on impairing products, potency caps and bans on imported synthetic cannabinoid compounds.",
+          "source": "MITechNews",
+          "url": "https://mitechnews.com/news/marijuana-business/new-efforts-to-save-michigan-hemp-industry-emerge-as-federal-ban-deadline-nears/"
+        }
+      ],
+      "national": [
+        {
+          "text": "The U.S. Court of Appeals for the Fourth Circuit ruled 2-1 in Bluestar Operations, LLC v. DEA that hexahydrocannabinol (HHC) meets the 2018 Farm Bill's definition of hemp, vacating the DEA's rule that had separately classified HHC as a Schedule I controlled substance; the court rejected the DEA's position that HHC is synthetic, finding instead that it is derived from THC or CBD extracted from the cannabis plant, though the panel noted recently enacted federal hemp restrictions could still limit HHC products regardless of the ruling.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/the-synthetic-cannabis-compound-hhc-is-federally-legal-hemp-federal-court-rules-overturning-dea-stance/"
+        },
+        {
+          "text": "Hemp farmers from at least 13 states, including South Carolina, sent a letter to Congress asking lawmakers to block the Dec. 11 federal hemp-derived THC product ban from taking effect and pass a regulatory framework instead, or, failing that, to grant a one- to two-year extension of current law so growers can secure contracts and plant their 2027 crops; Kentucky farmers said the looming deadline has already pushed hemp prices down from roughly $3.50 a pound to $1.90-$2.00 a pound.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/hemp-farmers-plead-with-congress-to-delay-thc-product-ban-scheduled-for-next-week-and-enact-regulations-instead/"
+        },
+        {
+          "text": "Usona Institute has completed a New Drug Application submission to the FDA for its synthetic psilocybin treatment in major depressive disorder, according to Psychedelic Alpha reporting carried in Psychedelics Today's Dec. 1 weekly policy briefing, intensifying its race with Compass Pathways, which completed its own NDA for COMP360 in treatment-resistant depression on Nov. 9; psilocybin remains a Schedule I controlled substance and neither therapy is FDA-approved.",
+          "source": "Psychedelics Today",
+          "url": "https://psychedelicstoday.com/2026/12/01/psychedelic-policy-briefing-december-1-2026/"
+        },
+        {
+          "text": "The DEA's proposed fiscal 2027 psychedelics production quotas show sharp increases over its unchanged 2026 figures, per Psychedelic Alpha reporting in Psychedelics Today's Dec. 1 briefing: ibogaine would rise from 210 grams to 12,002 grams, MDMA from 12,000 grams to 33,296 grams, and psilocybin from 50,000 grams to 60,000 grams, continuing the expansion the agency began under President Trump's April executive order on psychedelics research and access.",
+          "source": "Psychedelics Today",
+          "url": "https://psychedelicstoday.com/2026/12/01/psychedelic-policy-briefing-december-1-2026/"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "label": "Morning Brief",
