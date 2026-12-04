@@ -1,7 +1,52 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-04",
+      "label": "Morning Brief",
+      "title": "Michigan Medical Marijuana Sales Collapse 98% in Four Years as Recreational Market Marks Seven Years Nationally, Hemp Shops From Kentucky to Mississippi to North Carolina Brace for Dec. 11 Federal THC Ban",
+      "top": "In Michigan, Axios Detroit and Wisevoter both reported Dec. 3 that the state's medical marijuana program has nearly collapsed, with monthly medical sales falling 98% from $15.1 million in October 2022 to just $283,000 in October 2026; medical marijuana made up only 0.1% of the state's cannabis sales in October, down from 7.2% four years earlier, and the registered patient population fell 74% over the same span, from 188,638 to 49,119, even as medical flower remains pricier on average than recreational flower, which isn't subject to the state's new 24% wholesale tax. Separately, Michigan's Cannabis Regulatory Agency held a Dec. 2 education session with attorneys from Dykema on the federal hemp policy changes set to take effect Dec. 11. Nationally, with the federal hemp-derived THC ban's Dec. 11 deadline closing in alongside the government funding deadline, local outlets across the country reported businesses and consumers bracing for impact: Spectrum News 1 reported Dec. 2 that Louisville, Kentucky shoppers are stocking up on hemp products before the ban, while a separate Spectrum News 1 Kentucky report the same day described hemp farmers in limbo as prices fall; WLBT reported Dec. 3 that Mississippi hemp growers and CBD shop owners are angered and facing closure; WCCB Charlotte reported Dec. 3 that North Carolina businesses and customers are worried about the looming ban; and WBKO reported Dec. 4 that the ban remains set to take effect Dec. 11 unless Congress acts, with Sen. Rand Paul warning the entire U.S. hemp industry could be \"wiped out overnight\" if lawmakers don't act within the remaining days, as the White House pushes for hemp carve-outs in a year-end funding bill and Senate Republicans remain split on whether to allow any further delay.",
+      "local": [
+        {
+          "text": "Michigan's medical marijuana program has nearly collapsed, with monthly medical sales falling 98% from $15.1 million in October 2022 to just $283,000 in October 2026; medical marijuana accounted for just 0.1% of the state's cannabis product sales in October, down from 7.2% four years earlier, and the registered medical marijuana patient population fell 74% over the same period, from 188,638 to 49,119, even though medical purchases aren't subject to the state's 10% retail excise tax or its new 24% wholesale tax.",
+          "source": "Axios Detroit",
+          "url": "https://www.axios.com/local/detroit/2026/12/03/michigan-medical-marijuana-sales-decline"
+        },
+        {
+          "text": "Michigan's medical marijuana sales have plunged as the recreational market, which marks its seventh anniversary of legal sales this week, continues to grow; the state's active medical dispensary license count has also fallen as patients increasingly migrate to the recreational market.",
+          "source": "Wisevoter",
+          "url": "https://wisevoter.com/world/us/mi/2026/12/03/michigan-medical-marijuana-sales-decline"
+        },
+        {
+          "text": "Michigan's Cannabis Regulatory Agency held a Dec. 2 virtual education session with attorneys from the law firm Dykema on the federal changes to the legal definition of hemp set to take effect Dec. 11 absent last-minute congressional action, part of the agency's ongoing outreach to licensees ahead of the deadline.",
+          "source": "Michigan Cannabis Regulatory Agency",
+          "url": "https://www.michigan.gov/cra/resources/agency-event-page/2026/12/02/cra-education-session-federal-changes-to-hemp-policy-with-dykema"
+        }
+      ],
+      "national": [
+        {
+          "text": "The federal hemp THC ban remains set to take effect Dec. 11 unless Congress acts, with Sen. Rand Paul warning the entire U.S. hemp industry could be wiped out within the remaining days; the White House is pushing for hemp carve-outs in a year-end government funding bill, which must also pass by Dec. 11, while Senate Republicans remain split over whether to allow any further delay or regulatory alternative to the ban.",
+          "source": "WBKO",
+          "url": "https://www.wbko.com/2026/12/04/federal-hemp-thc-ban-set-take-effect-dec-11-unless-congress-acts/"
+        },
+        {
+          "text": "Mississippi hemp growers and CBD shop owners say they are angered and facing closure as the federal ban on most hemp-derived THC products nears, with business owners describing the looming Dec. 11 deadline as an existential threat to their operations and livelihoods.",
+          "source": "WLBT",
+          "url": "https://www.wlbt.com/2026/12/03/hemp-growers-cbd-shops-facing-closure-angered-by-looming-federal-hemp-ban/"
+        },
+        {
+          "text": "Local businesses and customers in the Charlotte, North Carolina area say they are worried about the impending federal hemp ban, as retailers that sell hemp-derived THC products brace for the Dec. 11 deadline with no clarity yet from Congress on a delay or regulatory fix.",
+          "source": "WCCB Charlotte",
+          "url": "https://www.wccbcharlotte.com/2026/12/03/local-businesses-customers-worried-about-federal-hemp-ban/"
+        },
+        {
+          "text": "Shoppers in Louisville, Kentucky have been stocking up on hemp-derived THC products ahead of the Dec. 11 ban, according to Spectrum News 1, while a companion report the same day said Kentucky hemp farmers are in limbo as the looming deadline continues to push processed hemp prices down.",
+          "source": "Spectrum News 1 Kentucky",
+          "url": "https://spectrumnews1.com/ky/louisville/news/2026/12/02/hemp-thc-ban-deadline"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "label": "Morning Brief",
